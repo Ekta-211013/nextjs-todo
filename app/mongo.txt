@@ -1,0 +1,3 @@
+mongod --replSet rs0 --port 27017 --bind_ip localhost --dbpath /srv/mongodb/rs0-0  --oplogSize 128
+
+ db.adminCommand({shutdown: 1, comment: "Convert to cluster"})
